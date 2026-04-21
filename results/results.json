@@ -1,0 +1,27 @@
+[
+  {
+    "lambda": 0.001,
+    "test_accuracy": 70.94,
+    "sparsity": 0.0,
+    "layer_report": [
+      {
+        "layer": "classifier.fc1",
+        "shape": "256\u00d71024",
+        "total_weights": 262144,
+        "sparsity_pct": 0.0
+      },
+      {
+        "layer": "classifier.fc2",
+        "shape": "128\u00d7256",
+        "total_weights": 32768,
+        "sparsity_pct": 0.0
+      },
+      {
+        "layer": "classifier.fc3",
+        "shape": "10\u00d7128",
+        "total_weights": 1280,
+        "sparsity_pct": 0.0
+      }
+    ]
+  }
+]
